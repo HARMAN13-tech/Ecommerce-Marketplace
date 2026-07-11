@@ -340,9 +340,9 @@ OTP    : 1234
 ## 👨‍💻 Author
 
 **Your Name**
-- 💼 LinkedIn: https://linkedin.com/in/deep-dhareru-562436370
-- 🐙 GitHub: https://github.com/DeepDhareru
-- 📧 Email: Deepakmon268@gmail.com
+- 💼 LinkedIn:www.linkedin.com/in/harman-saini-403796416
+- 🐙 GitHub:https://github.com/HARMAN13-tech
+- 📧 Email: harmanwork11@gmail.com
 
 
 
